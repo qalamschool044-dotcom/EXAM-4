@@ -1,0 +1,195 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.mm {
+    width: 100%;
+    background: white;
+}
+
+
+
+.nn {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+}
+
+.jj {
+    width: 80px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.jj img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.kk {
+    color: #aaa;
+    font-size: 10px;
+    line-height: 16px;
+}
+
+.ll1 {
+    display: flex;
+    gap: 5px;
+}
+
+.ll1 a {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.ll1 img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.ii4 {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.bb {
+    height: 36px;
+    padding: 0 20px;
+    background: #2dbb87;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.aa {
+    width: 100%;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-top: 1px solid #f2f2f2;
+}
+
+.aa a {
+    color: #888;
+    font-size: 11px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.aa a:nth-child(2) {
+    color: #5542c5;
+    font-weight: bold;
+}
+
+.pp09 {
+    display: none;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .nn {
+        display: none;
+    }
+
+    .aa {
+        display: none;
+    }
+
+    .pp09 {
+        width: 100%;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    .pp09 .jj {
+        width: 110px;
+        height: 55px;
+    }
+
+    .pp09 .kk {
+        font-size: 11px;
+        line-height: 20px;
+    }
+
+    .cc {
+        display: flex;
+        gap: 10px;
+    }
+
+    .dd,
+    .ee {
+        width: 55px;
+        height: 55px;
+        border: none;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .dd {
+        background: #2dbb87;
+    }
+
+    .ee {
+        background: #ffcc35;
+    }
+
+    .dd img,
+    .ee img {
+        width: 25px;
+        height: 25px;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .pp09 {
+        padding: 0 10px;
+    }
+
+    .pp09 .jj {
+        width: 90px;
+    }
+
+    .pp09 .kk {
+        font-size: 9px;
+    }
+
+    .dd,
+    .ee {
+        width: 45px;
+        height: 50px;
+    }
+}
