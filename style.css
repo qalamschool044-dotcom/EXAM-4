@@ -302,7 +302,7 @@ body {
     margin: 0;
 }
 
-/* MOBILE */
+
 
 @media (max-width: 700px) {
 
@@ -557,7 +557,7 @@ body {
 
 
 
-/* SECTION 4 */
+
 
 .s4 {
     width: 100%;
@@ -620,7 +620,7 @@ body {
     color: #77718f;
 }
 
-/* MOBILE */
+
 
 @media (max-width: 700px) {
 
@@ -690,7 +690,7 @@ body {
 
 
 
-/* SECTION 5 */
+
 
 .s5 {
     width: 100%;
@@ -774,7 +774,7 @@ body {
     object-fit: contain;
 }
 
-/* MOBILE */
+
 
 @media (max-width: 700px) {
 
@@ -1155,7 +1155,7 @@ body {
     margin-top: 16px;
 }
 
-/* PHONE */
+
 
 @media (max-width: 600px) {
 
@@ -1324,6 +1324,112 @@ body {
         width: 100%;
         padding: 10px;
         margin-top: 15px;
+    }
+
+}
+
+
+
+
+
+
+
+.xm {
+    max-width: 715px;
+    margin: 60px auto;
+    padding: 20px 0;
+    
+}
+
+.xm1 {
+    text-align: center;
+    font-size: 22px;
+    line-height: 30px;
+    color: #292929;
+    margin-bottom: 65px;
+}
+
+.xm2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.xm3 {
+    background-color: white;
+    padding: 25px 30px;
+    min-height: 137px;
+}
+
+.xm4 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.xm4 img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.xm4 h3 {
+    font-size: 14px;
+    color: #292929;
+}
+
+.xm3 p {
+    font-size: 10px;
+    line-height: 16px;
+    color: #85818e;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .xm {
+        width: 100%;
+        margin: 25px auto;
+        padding: 10px 6px;
+    }
+
+    .xm1 {
+        text-align: left;
+        font-size: 15px;
+        line-height: 21px;
+        margin-bottom: 20px;
+    }
+
+    .xm2 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .xm3 {
+        min-height: 0;
+        padding: 15px 18px;
+        border-radius: 15px;
+    }
+
+    .xm4 {
+        gap: 15px;
+        margin-bottom: 12px;
+    }
+
+    .xm4 img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .xm4 h3 {
+        font-size: 11px;
+    }
+
+    .xm3 p {
+        font-size: 9px;
+        line-height: 14px;
     }
 
 }
